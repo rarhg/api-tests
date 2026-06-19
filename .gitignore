@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+out/
+gradle-app.setting
+
+# IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+
+# Java
+*.class
+*.log
+
+# Allure reports
+allure-results/
+allure-report/
+
+# Local configuration
+local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/

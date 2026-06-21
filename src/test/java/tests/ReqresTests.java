@@ -114,6 +114,7 @@ public class ReqresTests {
     }
 
     // PUT-тесты
+    
     @Step("Обновить пользователя с ID {id}")
     @Test
     void updateUserTest() {
@@ -137,6 +138,7 @@ public class ReqresTests {
     }
 
     // DELETE-тесты
+    
     @Step("Удалить пользователя с ID {id}")
     @Test
     void deleteUserTest() {
